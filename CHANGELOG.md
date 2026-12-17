@@ -1,0 +1,38 @@
+# Changelog
+
+What's new on [illegal.photos](https://illegal.photos), newest first.
+
+Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Illegal-Photos-Public/issues/new/choose).
+
+## 2026-12-17
+
+### New
+
+- **Dashboard:** a sidebar with a page for everything, feature search (Ctrl K), and an Overview with your views, your storage and a checklist for finishing your page.
+- **Analytics:** see your visitors, their devices, where they came from on a world map, and which links get clicked.
+- **Links page:** add, reorder and style your social links in one place, with clicks per link.
+- **45 link platforms:** plus custom links with any icon, and wallet addresses visitors can copy.
+- **Template library:** publish your look, browse everyone else's, save favorites and share a template with a link. Using someone's template keeps your own content.
+- **Badges page:** show, hide, reorder and recolor your badges, and see how to earn the rest. There are 20 badges, each with its own art.
+- **Link previews:** set the title, description, image and tab icon people see when your page is shared.
+- **Page aliases:** up to 3 extra names that lead to your page.
+- **Account settings:** change your username, email or password, turn on two-factor login, sign out other devices, or delete your account.
+- **Banner:** a wide image or video across the top of your card.
+- **Click sound and animated tab title:** two new modules.
+- **More effects:** your own cursor image, background blur and weather, name effects, more splash screen options, icon and badge glow, and borders for each box.
+- **Discord:** show your Discord avatar and its decoration.
+- **Location:** an optional line under your name.
+- **Canvas:** select several boxes with Ctrl-click, drag them together, and lock boxes to each other.
+- **Help center:** searchable guides at [illegal.photos/help](https://illegal.photos/help).
+- **Suggest a feature:** send an idea from the [home page](https://illegal.photos/#suggest), no account needed.
+
+### Changed
+
+- New logo, and a cleaner look across the site.
+- The home page now has a free canvas you can try right there.
+- Log in and Sign up skip straight to your dashboard if you're already signed in.
+
+### Fixed
+
+- The editor's Save button no longer falls off the screen on phones.
+- The invite and waitlist forms fit on phones.
