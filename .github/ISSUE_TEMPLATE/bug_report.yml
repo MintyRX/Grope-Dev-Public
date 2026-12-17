@@ -1,0 +1,43 @@
+name: Bug report
+description: Something on illegal.photos is broken or looks wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Issues are public.** Leave out passwords, invite codes, email addresses and anything else private."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what went wrong? You can drop screenshots here.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - A bio page
+        - The editor (Customize)
+        - Another dashboard page
+        - Login or signup
+        - The home page or help center
+        - Somewhere else
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the page
+      placeholder: illegal.photos/yourname
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: iPhone 15, Safari
+    validations:
+      required: true

@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest something illegal.photos should do
+labels: [feature]
+body:
+  - type: markdown
+    attributes:
+      value: "**Issues are public.** You can also use the [form on the site](https://illegal.photos/#suggest) instead."
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would you use it for?
+  - type: textarea
+    id: example
+    attributes:
+      label: Seen it somewhere else?
+      description: A link or screenshot helps.
