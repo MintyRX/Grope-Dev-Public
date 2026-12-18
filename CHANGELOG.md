@@ -32,8 +32,11 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - New logo, and a cleaner look across the site.
 - The home page now has a free canvas you can try right there.
 - Log in and Sign up skip straight to your dashboard if you're already signed in.
+- The home page's "Your page in three steps" builds the page step by step as you scroll.
 
 ### Fixed
 
 - The editor's Save button no longer falls off the screen on phones.
 - The invite and waitlist forms fit on phones.
+- The phone on the home page waits until the live page has loaded, so a plainer version no longer flashes first.
+- The free canvas on the home page moves boxes smoothly and keeps them inside the frame, and Put it back always returns every box.
