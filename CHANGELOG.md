@@ -8,6 +8,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **Home page intro:** on your first visit the home page now opens behind a short illegal.photos logo screen while it loads, then the camera shutter in the logo opens and zooms you into the site. Click or press any key to skip it; it shows once per tab, and with reduced motion on it just fades.
 - **Discord bot commands:** /page shows anyone's page as a card in Discord, /stats shows your last 7 days. Linking Discord gives you the Member role, Premium gets the Premium role, and boosting gives you the Booster badge.
 
 ### Changed
