@@ -8,6 +8,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **Background video sound:** turn on Sound in Background to play your video's audio, with its own volume. It starts when a visitor clicks through your splash.
 - **Invites from Discord:** type /waitlist in our Discord to join the line. When a spot opens, the bot DMs you an invite code.
 - **Discord tickets:** press Open ticket in #open-a-ticket for a private channel with staff.
 - **Discord server card:** paste an invite and your page shows the server's icon, name, online and member counts, and a Join button.
