@@ -8,11 +8,17 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **Discord server card:** paste an invite and your page shows the server's icon, name, online and member counts, and a Join button.
+- **Falling particles:** emoji, shapes (dot, star, heart, snowflake) or your own small image drifting across your page. Mix several emoji, pick up to 120 particles, their direction, size, spread of sizes, color, opacity and speed, and add spin, sway, twinkle, fade or glow.
+- **More 3D particle options:** one color, two-tone or rainbow, round particles, rising or floating motion, and a field that leans toward the mouse.
 - **Home page intro:** on your first visit the home page now opens behind a short illegal.photos logo screen while it loads, then the camera shutter in the logo opens and zooms you into the site. Click or press any key to skip it; it shows once per tab, and with reduced motion on it just fades.
 - **Discord bot commands:** /page shows anyone's page as a card in Discord, /stats shows your last 7 days. Linking Discord gives you the Member role, Premium gets the Premium role, and boosting gives you the Booster badge.
 
 ### Changed
 
+- **Discord status row style:** one line with your avatar and a status dot, what you're playing, and the game's art on the right. While you're offline it can say when you were last seen.
+- **Display name:** can type itself out with a blinking cursor, and can show how long ago you joined.
+- **View counter:** a plain style without the pill, the full number (7,783 instead of 7.8K), and a location after it.
 - **Badges redrawn:** every badge is now a rounded metal tile with a bold stamped symbol, so they read clearly at small sizes on dark and light pages. Early is now a sunrise, Loud a speaker and Patron a crown.
 - **Discord preview in the editor:** your Discord status, Spotify and avatar show live in the editor before you save, and people without a Discord avatar get Discord's default one instead of a blank.
 - **Empty modules in the editor:** a module you add on the Free canvas now shows a labelled tile until it has something to show, like a picture or a username, so you can see it, click it and set it up. Visitors never see these tiles.
