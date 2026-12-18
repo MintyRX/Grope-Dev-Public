@@ -17,6 +17,10 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **Advanced editor:** the Modules list now sits above Connections, and right-clicking the preview opens the same menu as in Simple.
 - **Discord status, Spotify and Discord avatar** now come from our own Discord bot instead of Lanyard, and update within seconds. Join the illegal.photos Discord server to keep them live; you can leave the Lanyard server.
 
+### Fixed
+
+- **Pages with Discord status:** pages showing both the Discord and Spotify (or Avatar) modules failed to load with "This page couldn't load". They load again.
+
 ## 2026-12-17
 
 ### New
