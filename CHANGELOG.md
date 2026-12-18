@@ -40,3 +40,4 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - The invite and waitlist forms fit on phones.
 - The phone on the home page waits until the live page has loaded, so a plainer version no longer flashes first.
 - The free canvas on the home page moves boxes smoothly and keeps them inside the frame, and Put it back always returns every box.
+- Switching the editor preview between Desktop and Phone no longer stretches your canvas boxes, and turning Free canvas back on keeps the card behind your page.
