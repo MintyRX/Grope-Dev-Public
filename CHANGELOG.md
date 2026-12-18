@@ -8,6 +8,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **Discord tickets:** press Open ticket in #open-a-ticket for a private channel with staff.
 - **Discord server card:** paste an invite and your page shows the server's icon, name, online and member counts, and a Join button.
 - **Falling particles:** emoji, shapes (dot, star, heart, snowflake) or your own small image drifting across your page. Mix several emoji, pick up to 120 particles, their direction, size, spread of sizes, color, opacity and speed, and add spin, sway, twinkle, fade or glow.
 - **More 3D particle options:** one color, two-tone or rainbow, round particles, rising or floating motion, and a field that leans toward the mouse.
