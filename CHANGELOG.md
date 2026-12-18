@@ -27,6 +27,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Fixed
 
+- **Animated tab title in the editor:** turning on Animated tab title now animates the editor's own browser tab while you edit, so you can see what visitors get. Before, the editor showed nothing and it looked broken.
 - **Pages with Discord status:** pages showing both the Discord and Spotify (or Avatar) modules failed to load with "This page couldn't load". They load again.
 - **Music in the editor:** on the Free canvas you can now press play, pause and skip on the music player without grabbing the box. Drag it by the title to move it.
 
