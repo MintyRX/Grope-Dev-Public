@@ -34,8 +34,10 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Fixed
 
-- **Background video and click to enter:** on a page with a click-to-enter screen, the background video now waits on its first frame and starts when the visitor clicks through, instead of playing behind the screen.
+- **Videos and click to enter:** on a page with a click-to-enter screen, background and banner videos now wait on their first frame and start when the visitor clicks through, instead of playing behind the screen.
 - **Home page previews are silent:** the live page previews on the home page played a page's background video sound. They show the video without sound now, and no longer count as a view on that page.
+- **Right-click menu in the editor:** the menu now closes when you click anywhere else on your page or press Esc. Before, it stayed open until you clicked outside the preview.
+- **Free canvas on smaller screens:** on laptops, tablets and small windows, boxes ran into each other, like the avatar over your name. Your desktop layout now scales down to fit any screen 900px and wider, narrower screens show your phone layout, and small phones fit too. The editor preview does the same, so Desktop shows what a desktop visitor sees even in a small window.
 - **Video backgrounds in Opera and Firefox:** videos saved as HEVC (iPhone clips, TikTok downloads) played only their sound there, over a plain color. Uploads are now converted to H.264 first so every browser shows them. Re-upload a video that was affected.
 - **Deleting a file your page uses:** Storage now refuses to delete a file your saved page still shows, instead of leaving the page blank.
 - **Animated tab title in the editor:** turning on Animated tab title now animates the editor's own browser tab while you edit, so you can see what visitors get. Before, the editor showed nothing and it looked broken.
