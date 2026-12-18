@@ -8,6 +8,8 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **Discord verify:** verify for our Discord server at illegal.photos/verify, so we can add you back if the server ever has to move.
+
 - **Booster badge:** a new badge for boosting our Discord server.
 - **Dashboard:** a sidebar with a page for everything, feature search (Ctrl K), and an Overview with your views, your storage and a checklist for finishing your page.
 - **Analytics:** see your visitors, their devices, where they came from on a world map, and which links get clicked.
