@@ -31,6 +31,8 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Fixed
 
+- **Video backgrounds in Opera and Firefox:** videos saved as HEVC (iPhone clips, TikTok downloads) played only their sound there, over a plain color. Uploads are now converted to H.264 first so every browser shows them. Re-upload a video that was affected.
+- **Deleting a file your page uses:** Storage now refuses to delete a file your saved page still shows, instead of leaving the page blank.
 - **Animated tab title in the editor:** turning on Animated tab title now animates the editor's own browser tab while you edit, so you can see what visitors get. Before, the editor showed nothing and it looked broken.
 - **Pages with Discord status:** pages showing both the Discord and Spotify (or Avatar) modules failed to load with "This page couldn't load". They load again.
 - **Music in the editor:** on the Free canvas you can now press play, pause and skip on the music player without grabbing the box. Drag it by the title to move it.
