@@ -18,6 +18,8 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Changed
 
+- **Real view count in the editor:** the view counter in the editor preview now shows your page's real total instead of 0.
+- **Smoother Free canvas dragging:** boxes follow your pointer exactly while you drag or resize, then snap into place when you let go. Resizing no longer jumps, and boxes that fit their content resize from their center.
 - **Better search and share previews:** links to illegal.photos now show a share image, and search engines get the site's name and each page's name, bio and picture, so pages are easier to find.
 - **Spotify when nothing plays:** the Spotify card now shows a quiet "Not playing" card the same size as the playing one, so your layout no longer jumps when you stop listening. Turn off Idle card to hide it instead.
 - **Discord status row style:** one line with your avatar and a status dot, what you're playing, and the game's art on the right. While you're offline it can say when you were last seen.
