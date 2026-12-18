@@ -22,6 +22,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 ### Fixed
 
 - **Pages with Discord status:** pages showing both the Discord and Spotify (or Avatar) modules failed to load with "This page couldn't load". They load again.
+- **Music in the editor:** on the Free canvas you can now press play, pause and skip on the music player without grabbing the box. Drag it by the title to move it.
 
 ## 2026-12-17
 
