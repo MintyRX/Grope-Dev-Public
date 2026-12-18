@@ -8,6 +8,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **Invites from Discord:** type /waitlist in our Discord to join the line. When a spot opens, the bot DMs you an invite code.
 - **Discord tickets:** press Open ticket in #open-a-ticket for a private channel with staff.
 - **Discord server card:** paste an invite and your page shows the server's icon, name, online and member counts, and a Join button.
 - **Falling particles:** emoji, shapes (dot, star, heart, snowflake) or your own small image drifting across your page. Mix several emoji, pick up to 120 particles, their direction, size, spread of sizes, color, opacity and speed, and add spin, sway, twinkle, fade or glow.
