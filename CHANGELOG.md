@@ -8,6 +8,8 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Changed
 
+- **Empty modules in the editor:** a module you add on the Free canvas now shows a labelled tile until it has something to show, like a picture or a username, so you can see it, click it and set it up. Visitors never see these tiles.
+- **Advanced editor:** the Modules list now sits above Connections, and right-clicking the preview opens the same menu as in Simple.
 - **Discord status, Spotify and Discord avatar** now come from our own Discord bot instead of Lanyard, and update within seconds. Join the illegal.photos Discord server to keep them live; you can leave the Lanyard server.
 
 ## 2026-12-17
