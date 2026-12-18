@@ -15,10 +15,12 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **Falling particles:** emoji, shapes (dot, star, heart, snowflake) or your own small image drifting across your page. Mix several emoji, pick up to 120 particles, their direction, size, spread of sizes, color, opacity and speed, and add spin, sway, twinkle, fade or glow.
 - **More 3D particle options:** one color, two-tone or rainbow, round particles, rising or floating motion, and a field that leans toward the mouse.
 - **Home page intro:** on your first visit the home page now opens behind a short illegal.photos logo screen while it loads, then the camera shutter in the logo opens and zooms you into the site. Click or press any key to skip it; it shows once per tab, and with reduced motion on it just fades.
+- **Text color per module:** every module on the card has its own Text color at the top of its settings, in Simple and Advanced. Use page color puts it back. The view counter is also easier to read on any background.
 - **Discord bot commands:** /page shows anyone's page as a card in Discord, /stats shows your last 7 days. Linking Discord gives you the Member role, Premium gets the Premium role, and boosting gives you the Booster badge.
 
 ### Changed
 
+- **Link preview settings moved:** the title, description, image and tab icon for shared links are now only on Premium → Metadata in the dashboard, not in Customize.
 - **Real view count in the editor:** the view counter in the editor preview now shows your page's real total instead of 0.
 - **Smoother Free canvas dragging:** boxes follow your pointer exactly while you drag or resize, then snap into place when you let go. Resizing no longer jumps, and boxes that fit their content resize from their center.
 - **Better search and share previews:** links to illegal.photos now show a share image, and search engines get the site's name and each page's name, bio and picture, so pages are easier to find.
@@ -34,10 +36,20 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Fixed
 
+- **Show-password button in Edge:** the eye in the password box was black on black. It is visible now, and drop-down lists across the dashboard open dark instead of white.
+- **Reset password screen:** it has a Back to log in link now. Before, the only way out was the logo.
+- **Long error messages on the login screens:** a long link inside an error no longer pushes the card off a phone screen. It wraps inside the box.
 - **Videos and click to enter:** on a page with a click-to-enter screen, background and banner videos now wait on their first frame and start when the visitor clicks through, instead of playing behind the screen.
 - **Home page previews are silent:** the live page previews on the home page played a page's background video sound. They show the video without sound now, and no longer count as a view on that page.
+- **Text color on the display name:** the Text color of the Display name module now colors the name and its glow. Before, it only changed the location and Joined lines.
+- **Share previews without a picture:** a page with no avatar and no custom image showed no image when its link was shared. It shows the illegal.photos share image now.
+- **Bots and view counts:** search engine crawlers and link-preview bots that load a page no longer add to its view total.
+- **View count on home page previews:** the live page previews on the home page showed "0 views". They show the page's real total now.
+- **Home page module list on phones:** it now shows four modules per group with a Show all button. Before, the button did nothing and the whole list showed.
+- **Ctrl+Z in the editor:** undo now works wherever you last clicked in the editor, not only after clicking on the preview. Inside a text box it still undoes your typing.
 - **Right-click menu in the editor:** the menu now closes when you click anywhere else on your page or press Esc. Before, it stayed open until you clicked outside the preview.
 - **Free canvas on smaller screens:** on laptops, tablets and small windows, boxes ran into each other, like the avatar over your name. Your desktop layout now scales down to fit any screen 900px and wider, narrower screens show your phone layout, and small phones fit too. The editor preview does the same, so Desktop shows what a desktop visitor sees even in a small window.
+- **Pages made on a phone:** a Free canvas page edited and saved from a phone kept every box at its starting height, so the avatar sat on top of the name for everyone who visited. The editor now fits boxes to their content on a phone too. If your page looks like that, open the editor and press Save.
 - **Video backgrounds in Opera and Firefox:** videos saved as HEVC (iPhone clips, TikTok downloads) played only their sound there, over a plain color. Uploads are now converted to H.264 first so every browser shows them. Re-upload a video that was affected.
 - **Deleting a file your page uses:** Storage now refuses to delete a file your saved page still shows, instead of leaving the page blank.
 - **Animated tab title in the editor:** turning on Animated tab title now animates the editor's own browser tab while you edit, so you can see what visitors get. Before, the editor showed nothing and it looked broken.
@@ -57,7 +69,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **Links page:** add, reorder and style your social links in one place, with clicks per link.
 - **45 link platforms:** plus custom links with any icon, and wallet addresses visitors can copy.
 - **Template library:** publish your look, browse everyone else's, save favorites and share a template with a link. Using someone's template keeps your own content.
-- **Badges page:** show, hide, reorder and recolor your badges, and see how to earn the rest. There are 20 badges, each with its own art.
+- **Badges page:** show, hide, reorder and recolor your badges, and see how to earn the rest. There are 21 badges, each with its own art.
 - **Link previews:** set the title, description, image and tab icon people see when your page is shared.
 - **Page aliases:** up to 3 extra names that lead to your page.
 - **Account settings:** change your username, email or password, turn on two-factor login, sign out other devices, or delete your account.
