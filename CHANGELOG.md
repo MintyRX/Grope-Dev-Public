@@ -34,6 +34,8 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Fixed
 
+- **Background video and click to enter:** on a page with a click-to-enter screen, the background video now waits on its first frame and starts when the visitor clicks through, instead of playing behind the screen.
+- **Home page previews are silent:** the live page previews on the home page played a page's background video sound. They show the video without sound now, and no longer count as a view on that page.
 - **Video backgrounds in Opera and Firefox:** videos saved as HEVC (iPhone clips, TikTok downloads) played only their sound there, over a plain color. Uploads are now converted to H.264 first so every browser shows them. Re-upload a video that was affected.
 - **Deleting a file your page uses:** Storage now refuses to delete a file your saved page still shows, instead of leaving the page blank.
 - **Animated tab title in the editor:** turning on Animated tab title now animates the editor's own browser tab while you edit, so you can see what visitors get. Before, the editor showed nothing and it looked broken.
