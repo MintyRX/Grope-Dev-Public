@@ -6,6 +6,10 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ## 2026-12-18
 
+### New
+
+- **Discord bot commands:** /page shows anyone's page as a card in Discord, /stats shows your last 7 days. Linking Discord gives you the Member role, Premium gets the Premium role, and boosting gives you the Booster badge.
+
 ### Changed
 
 - **Discord preview in the editor:** your Discord status, Spotify and avatar show live in the editor before you save, and people without a Discord avatar get Discord's default one instead of a blank.
