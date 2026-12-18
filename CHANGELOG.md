@@ -12,6 +12,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Changed
 
+- **Badges redrawn:** every badge is now a rounded metal tile with a bold stamped symbol, so they read clearly at small sizes on dark and light pages. Early is now a sunrise, Loud a speaker and Patron a crown.
 - **Discord preview in the editor:** your Discord status, Spotify and avatar show live in the editor before you save, and people without a Discord avatar get Discord's default one instead of a blank.
 - **Empty modules in the editor:** a module you add on the Free canvas now shows a labelled tile until it has something to show, like a picture or a username, so you can see it, click it and set it up. Visitors never see these tiles.
 - **Advanced editor:** the Modules list now sits above Connections, and right-clicking the preview opens the same menu as in Simple. Social links is now first under Connections, and the arrow on a module opens and closes its settings like the rest of the row does.
