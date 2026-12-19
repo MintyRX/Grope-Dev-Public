@@ -36,6 +36,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Fixed
 
+- **Music with only the mute button:** on a page without a click-to-enter screen, the music no longer sits muted. Browsers block sound until a visitor interacts, so it now starts with sound on their first click, tap or key press anywhere on the page.
 - New modules now show up where you can see them in the free canvas editor, instead of below the screen where they looked broken.
 - Profile picture, badges and other fitted boxes now drag all the way to the edge of the page in the free canvas editor.
 - **Video uploads in Edge:** some HEVC videos stopped with "This video couldn't be converted" in Edge. When the browser's own converter fails, the upload now falls back to the built-in converter and finishes.
