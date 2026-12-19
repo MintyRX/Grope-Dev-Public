@@ -8,6 +8,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **Crop your avatar:** after you upload a profile picture, zoom in and drag it to choose which part shows. Drag the picture, scroll or use the slider to zoom, and Reset to start over.
 - **More Discord badges:** the Discord status card now shows your Nitro badge (after you verify at illegal.photos/verify) and your Server Booster badge when you boost the illegal.photos server. Add the badges Discord keeps private, like Nitro tenure, boost months, Quests and gifting, under More Badges in the card's settings.
 - **Discord badges:** the Discord status card shows your Discord profile badges (like HypeSquad, Active Developer or Early Supporter) next to your name. Pick which ones show under Badges in the card's settings.
 - **Cursor trails:** the cursor effect can leave sparkles, stars, hearts, emoji, a rainbow ribbon or fading ghosts of your own cursor image behind your mouse, make them fall, rise or scatter, and pop a burst wherever a visitor clicks.
