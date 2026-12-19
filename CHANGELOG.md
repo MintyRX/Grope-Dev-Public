@@ -13,6 +13,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **Creator badge:** a new badge for featured illegal.photos creators.
 - **Developer and Chief of Staff badges:** two new staff badges, for the people who build illegal.photos and lead its staff team.
 - **Request a feature on Discord:** press Request a feature in #request-a-feature, fill in the short form, and your idea goes straight to staff.
+- **Giveaways on Discord:** staff can run giveaways in the server. Press Enter on a giveaway to join, and press it again to leave.
 - **Status ring:** turn on Status ring in Avatar (with your Discord picture) to ring it green, amber, red or grey with your live Discord status. The Discord row style can show a ring instead of the dot.
 - **Discord rich presence:** the Discord status card shows what you're doing in full: up to two activities with their pictures, details, state and a progress bar or timer, and music from apps other than Spotify, like Apple Music.
 - **Discord card:** shows your display name and your @username, and the whole card opens your Discord profile.
