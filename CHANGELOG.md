@@ -29,6 +29,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Fixed
 
+- **Video uploads in Edge:** some HEVC videos stopped with "This video couldn't be converted" in Edge. When the browser's own converter fails, the upload now falls back to the built-in converter and finishes.
 - Signing in takes you back to the page you were trying to open, like a template link.
 - Screens under 1024px wide show the phone layout, and the editor's Desktop tab edits the desktop layout at every width.
 - Scaled pages sit in the middle of tall screens like an iPad held upright.
