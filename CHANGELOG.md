@@ -8,6 +8,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **New display name effects:** give your name a holographic foil that catches the light as you move your mouse or tilt your phone, flickering neon, molten ember, northern lights, an outline that fills in with ink, or 3D letters that turn in the light. Neon, outline and 3D use your accent color or the name's own Text color.
 - **Avatar decorations:** dress up your profile picture with any of 659 Discord shop decorations, searchable by name or collection, or one of 21 new animated originals like flames, hearts, cat ears, a crown, a halo, neon, snowfall and chains. The picker shows each one on your own picture, and you can still show the decoration your Discord account wears.
 - **Mouse parallax for particles:** the Particles field and Falling particles now shift as a visitor moves the mouse, near ones further than far ones, so the background feels deep. It's on for new effects; switch it with Mouse parallax in each effect's settings.
 - **Any cursor file works:** upload a Windows animated cursor (.ani), a .cur or .ico file, or any picture as your custom cursor. It's resized and converted for you, and animated cursors and GIFs keep moving on your page.
