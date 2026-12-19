@@ -24,6 +24,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Changed
 
+- **Quieter editor preview:** music, background video sound and click sounds start almost silent in the Customize preview, so autoplay no longer blasts you while you edit. Visitors still hear your page at the volume you set.
 - **Badge tooltips:** badge descriptions no longer end with a full stop.
 - **New colours:** illegal.photos is now black, grey and red, with a touch of ice blue light on the chrome. The lime accent is gone from the home page, the link preview picture, the canvas editor, the dashboard and the OG badge. Your own page keeps the colours you picked.
 - Switching between dashboard pages shows the page frame straight away instead of freezing, and pages load a little faster.
