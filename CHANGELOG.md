@@ -36,6 +36,32 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Fixed
 
+- **Typewriter bio:** a bio line is now always shown as plain text, exactly as typed, including characters like < and >.
+- **Switched-off modules:** the saved settings of a module you turned off (its links, bio lines or tracks) are no longer included in your public page.
+- **Saving in the editor after using another page:** after adding links, badges, metadata or a template on another dashboard page, going back to Customize and saving no longer wipes them. Every page now opens with your latest saved version.
+- **Links on Free canvas pages:** links switched on from the Links page now show on a Free canvas page. Before, they stayed hidden and Simple mode could not add them. The Links page also tells you when your links are hidden.
+- **Templates in the editor:** the Templates panel lists only your own templates. Other people's public templates no longer show there, and Delete says so when nothing was deleted.
+- **Editing on a phone:** opening the editor on a phone no longer changes a layout you made on a computer.
+- **Pages that failed to load:** a page no longer breaks for every visitor when a picture link is half-typed, or when one module can't run on a visitor's device (3D particles without WebGL).
+- **Help search:** Enter on a result opens the article. Before, the search reopened over it and nothing could be clicked. Arrow keys keep the selection in view, and the Esc label is a button you can tap.
+- **Help center on phones:** the menu closes when you tap the article you're on and opens at it, links to a section land below the top bar, and a wrong help link shows a help page.
+- **Long names, links and locations:** a long display name, bio link or location without spaces now wraps inside your card instead of being cut off on phones.
+- **Effects in Simple mode:** right-click empty space (or press Edit page) to open the settings of any effect that is on, or to remove it. Before, that needed Advanced mode.
+- **Editor menus:** the right-click menu opens on top of an open settings panel, stays inside the window near the bottom, and works with the arrow keys. Esc closes a settings panel.
+- **Send to back:** a module sent to the back stays in front of the Card instead of vanishing behind it.
+- **Undo:** typing a word or dragging a slider is one undo step, so a sentence no longer uses up the history. Ctrl+Shift+Z no longer undoes twice.
+- **Module settings:** text fields stop at their limit and number fields wait for a valid number, so a module no longer goes blank while you type.
+- **Theme presets:** Chrome and Holo look the same whatever preset you clicked before.
+- **Replay intro:** the intro plays once per click, not again on every Simple/Advanced switch.
+- **Editor on a phone:** the More menu closes when you tap the preview, and the toolbar no longer jumps when you pick a box.
+- **Connections:** a username is looked up once you stop typing, not on every key.
+- **Home page with a keyboard:** the live previews no longer grab the keyboard, so Page Down, Space and Tab work straight away. The claim field and the Show all button show where focus is.
+- **Login and sign-up screens:** buttons dim and lock while your request is sent, the links under the form are easier to tap, the password rule stays visible while you type, and the two-factor code is large and centred.
+- **Music player:** an uploaded track shows its length before you press play, and the seek bar fits on very small phones.
+- **Crypto addresses:** if your browser blocks copying, the address pops up so you can copy it by hand.
+- **Search engines:** pages whose username starts with login, signup, verify, sandbox, dashboard or onboarding are no longer hidden from search. illegal.photos/Demo opens the demo page whatever capitals you type.
+- **Dashboard overview:** the "Among the first 100% of users" note no longer shows for newer accounts.
+- **Button hover:** colors fade in smoothly instead of snapping.
 - **Show-password button in Edge:** the eye in the password box was black on black. It is visible now, and drop-down lists across the dashboard open dark instead of white.
 - **Reset password screen:** it has a Back to log in link now. Before, the only way out was the logo.
 - **Long error messages on the login screens:** a long link inside an error no longer pushes the card off a phone screen. It wraps inside the box.
