@@ -8,6 +8,8 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **Founding premium:** everyone who signs up before paid premium launches gets premium free, forever, including premium features added later. Everyone already here is a founding member, and founding members get the Early badge.
+- **Creator badge:** a new badge for featured illegal.photos creators.
 - **Request a feature on Discord:** press Request a feature in #request-a-feature, fill in the short form, and your idea goes straight to staff.
 - **Status ring:** turn on Status ring in Avatar (with your Discord picture) to ring it green, amber, red or grey with your live Discord status. The Discord row style can show a ring instead of the dot.
 - **Discord card:** shows your display name and your @username, and the whole card opens your Discord profile.
