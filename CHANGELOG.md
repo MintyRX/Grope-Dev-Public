@@ -15,6 +15,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **Creator badge:** a new badge for featured illegal.photos creators.
 - **Developer and Chief of Staff badges:** two new staff badges, for the people who build illegal.photos and lead its staff team.
 - **Request a feature on Discord:** press Request a feature in #request-a-feature, fill in the short form, and your idea goes straight to staff.
+- **New home page motion:** glossy black keys with little icons fly in and click onto a ball, turn over into red, white and black, then the ball opens into a ring around the live page; one chrome chain drops across the phone and down through the ring while another circles them both, they cast real shadows on the phone, and pull straight across the screen as you scroll, glowing red in the coloured sections; bright parts give off a soft glow; a liquid chrome star swings on a chain by Free vs premium; the colour shifts from section to section, cards float past at their own speed, headings streak in, list rows slide in, and a member pass with a chrome star swings down on a ball chain by the sign-up forms; it looks the same on every visit and eases off on slower computers.
 - **Giveaways on Discord:** staff can run giveaways in the server. Press Enter on a giveaway to join, and press it again to leave.
 - **Status ring:** turn on Status ring in Avatar (with your Discord picture) to ring it green, amber, red or grey with your live Discord status. The Discord row style can show a ring instead of the dot.
 - **Discord rich presence:** the Discord status card shows what you're doing in full: up to two activities with their pictures, details, state and a progress bar or timer, and music from apps other than Spotify, like Apple Music.
@@ -23,6 +24,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Changed
 
+- **New colours:** illegal.photos is now black, grey and red, with a touch of ice blue light on the chrome. The lime accent is gone from the home page, the link preview picture, the canvas editor, the dashboard and the OG badge. Your own page keeps the colours you picked.
 - Switching between dashboard pages shows the page frame straight away instead of freezing, and pages load a little faster.
 - We now measure how fast pages load for real visitors, so we can find and fix slow spots.
 - The editor opens in Advanced, and remembers Simple or Advanced on each device.
