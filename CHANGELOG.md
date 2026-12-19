@@ -4,6 +4,36 @@ What's new on [illegal.photos](https://illegal.photos), newest first.
 
 Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Illegal-Photos-Public/issues/new/choose).
 
+## 2026-12-19
+
+### New
+
+- **Status ring:** turn on Status ring in Avatar (with your Discord picture) to ring it green, amber, red or grey with your live Discord status. The Discord row style can show a ring instead of the dot.
+- **Discord card:** shows your display name and your @username, and the whole card opens your Discord profile.
+
+### Changed
+
+- The editor opens in Advanced, and remembers Simple or Advanced on each device.
+- A page saved as Card stays a Card when you open the editor.
+- The view counter says "1 view" instead of "1 views".
+- The Discord card no longer shows the bare words online or dnd when there is no status to show.
+- The waitlist is gone. Get an invite from someone with a page or ask in our Discord, and when signups are open you need no invite at all.
+
+### Fixed
+
+- Signing in takes you back to the page you were trying to open, like a template link.
+- Screens under 1024px wide show the phone layout, and the editor's Desktop tab edits the desktop layout at every width.
+- Scaled pages sit in the middle of tall screens like an iPad held upright.
+- Save no longer sticks on "Saving…" when the connection drops, and opening the editor no longer lights up Save with nothing changed.
+- Edits made while an upload finishes are kept.
+- On a phone, swiping over the editor preview scrolls the page. Tap a box first to move it.
+- Using your own template changes the look only, not your modules.
+- Clicks count for links saved without https://, like x.com/you, and for email links.
+- Chrome cards show dark text, so it stays readable on the bright metal.
+- Preview music and the scrolling tab title stop when you leave the editor.
+- Turning a module off no longer leaves a gap in the phone layout.
+- Background video sound starts on your first tap on phones.
+
 ## 2026-12-18
 
 ### New
