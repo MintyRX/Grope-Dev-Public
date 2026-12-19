@@ -34,6 +34,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - Preview music and the scrolling tab title stop when you leave the editor.
 - Turning a module off no longer leaves a gap in the phone layout.
 - Background video sound starts on your first tap on phones.
+- Modules you turn off stay private.
 
 ## 2026-12-18
 
