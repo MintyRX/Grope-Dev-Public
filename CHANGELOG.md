@@ -12,6 +12,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **Creator badge:** a new badge for featured illegal.photos creators.
 - **Request a feature on Discord:** press Request a feature in #request-a-feature, fill in the short form, and your idea goes straight to staff.
 - **Status ring:** turn on Status ring in Avatar (with your Discord picture) to ring it green, amber, red or grey with your live Discord status. The Discord row style can show a ring instead of the dot.
+- **Discord rich presence:** the Discord status card shows what you're doing in full: up to two activities with their pictures, details, state and a progress bar or timer, and music from apps other than Spotify, like Apple Music.
 - **Discord card:** shows your display name and your @username, and the whole card opens your Discord profile.
 - **Discord server card:** on a computer, Join opens the invite in your Discord app, and in the browser if the app isn't there.
 
