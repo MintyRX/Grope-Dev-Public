@@ -8,6 +8,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **More Discord badges:** the Discord status card now shows your Nitro badge (after you verify at illegal.photos/verify) and your Server Booster badge when you boost the illegal.photos server. Add the badges Discord keeps private, like Nitro tenure, boost months, Quests and gifting, under More Badges in the card's settings.
 - **Discord badges:** the Discord status card shows your Discord profile badges (like HypeSquad, Active Developer or Early Supporter) next to your name. Pick which ones show under Badges in the card's settings.
 - **Cursor trails:** the cursor effect can leave sparkles, stars, hearts, emoji, a rainbow ribbon or fading ghosts of your own cursor image behind your mouse, make them fall, rise or scatter, and pop a burst wherever a visitor clicks.
 - **Founding premium:** everyone who signs up before paid premium launches gets premium free, forever, including premium features added later. Everyone already here is a founding member, and founding members get the Early badge.
