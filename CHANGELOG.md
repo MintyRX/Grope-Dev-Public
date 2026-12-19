@@ -8,6 +8,8 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **Any audio format:** upload music as WAV, FLAC, OGG, Opus, M4A, AAC, AIFF, WMA and more. It's converted to MP3 in your browser while it uploads, so it plays everywhere.
+- **Mute button only:** turn it on in Music player to show just a small speaker button instead of the full player. Music still starts after your splash.
 - **Background video sound:** turn on Sound in Background to play your video's audio, with its own volume. It starts when a visitor clicks through your splash.
 - **Invites from Discord:** type /waitlist in our Discord to join the line. When a spot opens, the bot DMs you an invite code.
 - **Discord tickets:** press Open ticket in #open-a-ticket for a private channel with staff.
