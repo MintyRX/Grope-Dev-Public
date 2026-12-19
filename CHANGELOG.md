@@ -8,6 +8,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **Cursor trails:** the cursor effect can leave sparkles, stars, hearts, emoji, a rainbow ribbon or fading ghosts of your own cursor image behind your mouse, make them fall, rise or scatter, and pop a burst wherever a visitor clicks.
 - **Founding premium:** everyone who signs up before paid premium launches gets premium free, forever, including premium features added later. Everyone already here is a founding member, and founding members get the Early badge.
 - **Creator badge:** a new badge for featured illegal.photos creators.
 - **Developer and Chief of Staff badges:** two new staff badges, for the people who build illegal.photos and lead its staff team.
