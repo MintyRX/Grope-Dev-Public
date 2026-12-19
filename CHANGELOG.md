@@ -21,6 +21,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Changed
 
+- Switching between dashboard pages shows the page frame straight away instead of freezing, and pages load a little faster.
 - We now measure how fast pages load for real visitors, so we can find and fix slow spots.
 - The editor opens in Advanced, and remembers Simple or Advanced on each device.
 - A page saved as Card stays a Card when you open the editor.
