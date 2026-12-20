@@ -20,6 +20,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **Premade cursors:** the Cursor effect now has 30 ready-made cursors to pick from: arrows like Chrome, Gold, Ember, Neon and Pixel, and shapes like a crosshair, flame, ghost, skull, sword and cherry. Hover one to try it, click to use it. No upload needed.
 - **Separate domain for image links:** Image host now has its own Link domain list, so your screenshot and paste links can use a different domain from your page. Anyone already on a custom domain keeps it for both.
 - **See your upload key any time:** Dashboard → Image host → Desktop app now has Reveal and Copy for your key whenever you need it, not just when you make it. Keys made before today need one new key first.
+- **Safer sign-in messages:** the login, sign-up and password pages now only show our own messages, so a link can't put made-up text on them.
 - **Bigger uploads from the desktop app:** screenshots and screen recordings from the app can now be up to your normal file limit instead of 4 MB, so longer recordings upload too.
 - **Big galleries load in full:** accounts with more than 1000 uploads now see every file in Image host and the page editor, the storage bar counts all of them, deleting an account removes all of its files, and the sitemap lists more than 1000 pages.
 - **Desktop app for Windows:** capture a region, your whole screen or a screen recording with one hotkey, and it uploads to your Image host with the link already copied. Get your upload key from Dashboard → Image host → Desktop app.
@@ -45,6 +46,9 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **Safer desktop app:** the desktop app now opens only secure (https) links, refuses permissions it doesn't need, checks file sizes before loading a file, and encrypts an upload key that was saved unencrypted before. Version 0.3.1.
 - **Desktop uploads that stall stop and offer Retry:** if nothing moves for 30 seconds the app says the upload stalled and shows a Retry button, and big files show how far along they are. Version 0.3.2.
 - **No dead links from the desktop app:** a screenshot or recording only gets a working link once the site has checked it really uploaded. Uploads that never finished are cleared on their own and give your storage back. Update the app to 0.3.0 to have links checked right away.
+
+- **Animated cursor files:** a broken or oversized .ani cursor no longer freezes the page or the upload. Very long cursors keep their first 300 frames.
+- **Particle parallax off:** switching Mouse parallax off now settles the particles back to the centre instead of leaving them shifted.
 
 - **illegal.photos is now grope.dev:** new name, new address, same site. Your page, username, badges and settings stay exactly as they are, and your page lives at grope.dev/yourname.
 - **Discord messages in red:** messages from our Discord bot now use the site's red and a new red banner.
