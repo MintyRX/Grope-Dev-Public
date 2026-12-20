@@ -31,6 +31,15 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **New Discord banner:** a new 3D grope.dev banner on our Discord bot's messages, old ones included: the chrome G swinging on a chrome chain.
 - **New Discord invite:** every Discord link on grope.dev now uses our new address, discord.gg/gropes.
 
+### Fixed
+
+- **Private domains show only you:** a private custom domain now shows only your own page, files and pastes, not other people's.
+- **Removing a domain:** removing a domain works again when people use it for both their page and their image links, and it only says Removed once it really is gone.
+- **Back to grope.dev any time:** you can switch your links back to grope.dev even after premium ends.
+- **Emoji in folder and paste names:** a folder or paste title that ends in an emoji right at the length limit now saves instead of failing.
+- **New folder in the gallery:** New folder… now asks for a name instead of making a folder with a broken name.
+- **ShareX setup keeps your desktop app working:** Download ShareX config now uses your current upload key, so the desktop app keeps uploading. A new key is only made if you have none, or yours is too old to show again.
+
 ## 2026-12-19
 
 ### New
