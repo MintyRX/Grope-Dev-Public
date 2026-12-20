@@ -10,6 +10,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 - **illegal.photos is now grope.dev:** new name, new address, same site. Your page, username, badges and settings stay exactly as they are, and your page lives at grope.dev/yourname.
 - **Discord messages in red:** messages from our Discord bot now use the site's red and a new red banner.
+- **New logo:** a chrome G for grope.dev, on the tab icon, the home screen icon, Discord messages, the loading screen and the keys on the home page.
 
 ## 2026-12-19
 
