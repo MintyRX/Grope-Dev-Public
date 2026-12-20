@@ -6,7 +6,13 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ## 2026-12-20
 
+### New
+
+- **Custom domains:** show your page on a domain you own, like yourname.com. Add it in Premium → Custom domain, add the one DNS record we show you, and it goes live with a secure padlock. Your grope.dev link keeps working.
+
 ### Changed
+
+- **New Discord invite:** join our Discord at discord.gg/gropes.
 
 - **illegal.photos is now grope.dev:** new name, new address, same site. Your page, username, badges and settings stay exactly as they are, and your page lives at grope.dev/yourname.
 - **Discord messages in red:** messages from our Discord bot now use the site's red and a new red banner.
