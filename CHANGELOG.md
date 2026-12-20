@@ -32,6 +32,12 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **Admin history:** the admin panel now keeps a list of what staff changed, who changed it and when, and shows the latest 50 actions.
 - **Terms and privacy filled in:** the Terms of Service and Privacy Policy now name who runs grope.dev and the email to write to about your data.
 
+### Polish
+
+- **Links from just a username:** type only your username for GitHub, X, Instagram, TikTok, YouTube, Twitch and many more, and the link goes to your profile instead of nowhere. Each box now says what to type.
+- **No empty links:** a link you added but never filled in isn't saved to your page anymore.
+- **Screen readers:** the admin pages no longer have two main areas, so screen readers find their content properly.
+
 ### Changed
 
 - **Custom domains work like a community list:** add your own domain as public (anyone can use it) or private (just you), and apply any public domain from the searchable list. Your page and your image host links and pastes all use the domain you apply.
