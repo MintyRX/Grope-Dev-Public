@@ -8,6 +8,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **Separate domain for image links:** Image host now has its own Link domain list, so your screenshot and paste links can use a different domain from your page. Anyone already on a custom domain keeps it for both.
 - **See your upload key any time:** Dashboard → Image host → Desktop app now has Reveal and Copy for your key whenever you need it, not just when you make it. Keys made before today need one new key first.
 - **Bigger uploads from the desktop app:** screenshots and screen recordings from the app can now be up to your normal file limit instead of 4 MB, so longer recordings upload too.
 - **Desktop app for Windows:** capture a region, your whole screen or a screen recording with one hotkey, and it uploads to your Image host with the link already copied. Get your upload key from Dashboard → Image host → Desktop app.
