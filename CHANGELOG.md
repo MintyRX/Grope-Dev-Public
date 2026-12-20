@@ -25,6 +25,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **Big galleries load in full:** accounts with more than 1000 uploads now see every file in Image host and the page editor, the storage bar counts all of them, deleting an account removes all of its files, and the sitemap lists more than 1000 pages.
 - **Desktop app for Windows:** capture a region, your whole screen or a screen recording with one hotkey, and it uploads to your Image host with the link already copied. Get your upload key from Dashboard → Image host → Desktop app.
 - **Preview templates with your own content:** the full template preview has a new switch, With my content, that shows the look with your avatar, name, bio and links, exactly as it would look after you use it.
+- **More automatic checks:** uploads, pastes, custom domains, templates and view counts now have more automatic checks on the database rules behind them, so a change that breaks one is caught before it ships.
 - **Template previews:** template cards now show the real saved page, live, instead of a colour sketch. Click one to open a full preview with its intro, music and effects, switch between desktop and phone, and use it right from there.
 - **Image host:** upload screenshots and clips from the new Image host page, sort them into folders, and share each one with a short grope.dev/i link that shows the picture or clip right in Discord. Set up ShareX in two clicks to upload every screenshot automatically, and share text with pastes at grope.dev/p.
 - **Custom domains:** pick a domain for your page and image host links in Premium → Domains, or add one you own. Your grope.dev links keep working.
@@ -42,6 +43,8 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 ### Changed
 
 - **Custom domains work like a community list:** add your own domain as public (anyone can use it) or private (just you), and apply any public domain from the searchable list. Your page and your image host links and pastes all use the domain you apply.
+- **Your domain everywhere in the dashboard:** once you pick a custom domain for your page, the sidebar, Overview, Share your page (link and QR code), the editor, Aliases and Metadata all show and copy your page on that domain.
+- **Still cursors with reduced motion:** if your device asks for less motion, a custom cursor picture now still shows. Animated cursors show their first frame instead of moving.
 - **New Discord invite:** join our Discord at discord.gg/gropes.
 - **Safer desktop app:** the desktop app now opens only secure (https) links, refuses permissions it doesn't need, checks file sizes before loading a file, and encrypts an upload key that was saved unencrypted before. Version 0.3.1.
 - **Desktop uploads that stall stop and offer Retry:** if nothing moves for 30 seconds the app says the upload stalled and shows a Retry button, and big files show how far along they are. Version 0.3.2.
