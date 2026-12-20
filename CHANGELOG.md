@@ -12,6 +12,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **Discord messages in red:** messages from our Discord bot now use the site's red and a new red banner.
 - **New logo:** a chrome G for grope.dev, on the tab icon, the home screen icon, Discord messages, the loading screen and the keys on the home page.
 - **New Discord banner:** a new 3D grope.dev banner on our Discord bot's messages, old ones included: the chrome G swinging on a chrome chain.
+- **New Discord invite:** every Discord link on grope.dev now uses our new address, discord.gg/gropes.
 
 ## 2026-12-19
 
