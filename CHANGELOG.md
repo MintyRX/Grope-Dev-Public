@@ -73,6 +73,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **Emoji in folder and paste names:** a folder or paste title that ends in an emoji right at the length limit now saves instead of failing.
 - **New folder in the gallery:** New folder… now asks for a name instead of making a folder with a broken name.
 - **ShareX setup keeps your desktop app working:** Download ShareX config now uses your current upload key, so the desktop app keeps uploading. A new key is only made if you have none, or yours is too old to show again.
+- **Help center and Badges with a keyboard or screen reader:** each help topic in the sidebar now has its own open and close button next to its link, and the badge preview is announced as a preview.
 - **Image host with a screen reader:** each picture and clip in your gallery now reads out what it is, when it was uploaded and its size, instead of an unnamed link.
 - **Domain lists on phones:** the Apply button now always sits on the right of each domain, and long domain names show in full when you hover them.
 - The Customize page no longer scrolls sideways on phones when you have an upload with a long file name.
