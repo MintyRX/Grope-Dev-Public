@@ -60,6 +60,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **illegal.photos is now grope.dev:** new name, new address, same site. Your page, username, badges and settings stay exactly as they are, and your page lives at grope.dev/yourname.
 - **Discord messages in red:** messages from our Discord bot now use the site's red and a new red banner.
 - **New logo:** a chrome G for grope.dev, on the tab icon, the home screen icon, Discord messages, the loading screen and the keys on the home page.
+- **Premium checks ready:** once premium launches, aliases and a custom domain for image links only work on a premium plan, and anyone who leaves premium can still remove their domain or switch back to the main one.
 - **New Discord banner:** a new 3D grope.dev banner on our Discord bot's messages, old ones included: the chrome G swinging on a chrome chain.
 - **Freed domains come off our host too:** when a domain someone started setting up but never finished is freed for someone else, it's now removed from our hosting as well, so the new owner starts clean.
 - **New Discord invite:** every Discord link on grope.dev now uses our new address, discord.gg/gropes.
