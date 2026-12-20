@@ -8,6 +8,8 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **See your upload key any time:** Dashboard → Image host → Desktop app now has Reveal and Copy for your key whenever you need it, not just when you make it. Keys made before today need one new key first.
+- **Bigger uploads from the desktop app:** screenshots and screen recordings from the app can now be up to your normal file limit instead of 4 MB, so longer recordings upload too.
 - **Desktop app for Windows:** capture a region, your whole screen or a screen recording with one hotkey, and it uploads to your Image host with the link already copied. Get your upload key from Dashboard → Image host → Desktop app.
 - **Preview templates with your own content:** the full template preview has a new switch, With my content, that shows the look with your avatar, name, bio and links, exactly as it would look after you use it.
 - **Template previews:** template cards now show the real saved page, live, instead of a colour sketch. Click one to open a full preview with its intro, music and effects, switch between desktop and phone, and use it right from there.
