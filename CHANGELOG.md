@@ -9,12 +9,13 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 ### New
 
 - **Image host:** upload screenshots and clips from the new Image host page, sort them into folders, and share each one with a short grope.dev/i link that shows the picture or clip right in Discord. Set up ShareX in two clicks to upload every screenshot automatically, and share text with pastes at grope.dev/p.
-- **Custom domains:** show your page on a domain you own, like yourname.com. Add it in Premium → Custom domain, add the one DNS record we show you, and it goes live with a secure padlock. Your grope.dev link keeps working.
+- **Custom domains:** pick a domain for your page and image host links in Premium → Domains, or add one you own. Your grope.dev links keep working.
 - **Terms and privacy:** grope.dev now has a [Terms of Service](https://grope.dev/terms) and a [Privacy Policy](https://grope.dev/privacy), linked from the home page, sign-up and the help center. They spell out what we collect, why, and how to get it removed.
 - **Terms and privacy filled in:** the Terms of Service and Privacy Policy now name who runs grope.dev and the email to write to about your data.
 
 ### Changed
 
+- **Custom domains work like a community list:** add your own domain as public (anyone can use it) or private (just you), and apply any public domain from the searchable list. Your page and your image host links and pastes all use the domain you apply.
 - **New Discord invite:** join our Discord at discord.gg/gropes.
 
 - **illegal.photos is now grope.dev:** new name, new address, same site. Your page, username, badges and settings stay exactly as they are, and your page lives at grope.dev/yourname.
