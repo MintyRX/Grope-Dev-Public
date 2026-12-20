@@ -34,6 +34,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Fixed
 
+- **Emoji stay whole:** a name, template description, paste preview or message cut at its length limit no longer breaks an emoji in half, and the round initial in the dashboard menu shows your emoji when your name starts with one.
 - **Private domains show only you:** a private custom domain now shows only your own page, files and pastes, not other people's.
 - **Removing a domain:** removing a domain works again when people use it for both their page and their image links, and it only says Removed once it really is gone.
 - **Back to grope.dev any time:** you can switch your links back to grope.dev even after premium ends.
