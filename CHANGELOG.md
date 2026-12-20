@@ -18,6 +18,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **Paste tools:** pastes now have a Copy button and a Wrap lines switch, so long lines are easy to read on a phone.
 - **Premade cursors:** the Cursor effect now has 30 ready-made cursors to pick from: arrows like Chrome, Gold, Ember, Neon and Pixel, and shapes like a crosshair, flame, ghost, skull, sword and cherry. Hover one to try it, click to use it. No upload needed.
 - **Your new page isn't empty:** a page you just claimed starts with your name showing and your picture switched on, ready for you to add one, so your first preview has something to build on.
 - **Separate domain for image links:** Image host now has its own Link domain list, so your screenshot and paste links can use a different domain from your page. Anyone already on a custom domain keeps it for both.
