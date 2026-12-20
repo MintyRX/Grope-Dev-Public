@@ -20,6 +20,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **Custom domains:** pick a domain for your page and image host links in Premium → Domains, or add one you own. Your grope.dev links keep working.
 - **Terms and privacy:** grope.dev now has a [Terms of Service](https://grope.dev/terms) and a [Privacy Policy](https://grope.dev/privacy), linked from the home page, sign-up and the help center. They spell out what we collect, why, and how to get it removed.
 - **Safer admin tools:** staff can no longer ban or delete another admin without removing their admin role first, a file limit can't be set above the storage limit, and the admin panel now says so when a ban, invite or idea change didn't go through instead of reporting success.
+- **Admin history:** the admin panel now keeps a list of what staff changed, who changed it and when, and shows the latest 50 actions.
 - **Terms and privacy filled in:** the Terms of Service and Privacy Policy now name who runs grope.dev and the email to write to about your data.
 
 ### Changed
