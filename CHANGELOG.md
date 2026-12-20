@@ -8,6 +8,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **Template previews:** template cards now show the real saved page, live, instead of a colour sketch. Click one to open a full preview with its intro, music and effects, switch between desktop and phone, and use it right from there.
 - **Image host:** upload screenshots and clips from the new Image host page, sort them into folders, and share each one with a short grope.dev/i link that shows the picture or clip right in Discord. Set up ShareX in two clicks to upload every screenshot automatically, and share text with pastes at grope.dev/p.
 - **Custom domains:** pick a domain for your page and image host links in Premium → Domains, or add one you own. Your grope.dev links keep working.
 - **Terms and privacy:** grope.dev now has a [Terms of Service](https://grope.dev/terms) and a [Privacy Policy](https://grope.dev/privacy), linked from the home page, sign-up and the help center. They spell out what we collect, why, and how to get it removed.
