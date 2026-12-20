@@ -37,6 +37,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **Admin history:** the admin panel now keeps a list of what staff changed, who changed it and when, and shows the latest 50 actions.
 - **Terms and privacy filled in:** the Terms of Service and Privacy Policy now name who runs grope.dev and the email to write to about your data.
 
+- **Deleting your account cleans up your domains:** custom domains you added that are private or never went live are now removed with your account, and the Privacy Policy lists everything deletion removes.
 ### Polish
 
 - **Links from just a username:** type only your username for GitHub, X, Instagram, TikTok, YouTube, Twitch and many more, and the link goes to your profile instead of nowhere. Each box now says what to type.
