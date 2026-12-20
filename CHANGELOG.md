@@ -73,7 +73,11 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **Emoji in folder and paste names:** a folder or paste title that ends in an emoji right at the length limit now saves instead of failing.
 - **New folder in the gallery:** New folder… now asks for a name instead of making a folder with a broken name.
 - **ShareX setup keeps your desktop app working:** Download ShareX config now uses your current upload key, so the desktop app keeps uploading. A new key is only made if you have none, or yours is too old to show again.
+### Improved
 
+- **More accurate analytics:** scripts and empty browsers are treated as bots, and visits from grope.dev or your own custom domain no longer show up as referrers. The Analytics page now says days run on UTC time.
+
+- **Connection cards stay calm when a service has trouble:** if GitHub, Steam, YouTube, Twitch, Roblox or a Discord server is slow, down or answers nonsense, its card now stays hidden instead of waiting or breaking, and we ask that service less often while it recovers.
 ## 2026-12-19
 
 ### New
