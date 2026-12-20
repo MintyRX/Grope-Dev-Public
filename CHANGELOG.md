@@ -6,6 +6,12 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ## 2026-12-20
 
+### Improved
+
+- **Steadier connections:** GitHub, YouTube, Twitch, Steam and Roblox cards on pages are better protected from one visitor overloading them, so they keep loading for everyone.
+- **Idea form stays open:** the feature idea form on the home page can no longer be filled up by one person sending many ideas.
+- **Emoji in names and descriptions:** a display name or template description that ends in an emoji at the length limit now saves instead of failing.
+
 ### New
 
 - **Premade cursors:** the Cursor effect now has 30 ready-made cursors to pick from: arrows like Chrome, Gold, Ember, Neon and Pixel, and shapes like a crosshair, flame, ghost, skull, sword and cherry. Hover one to try it, click to use it. No upload needed.
