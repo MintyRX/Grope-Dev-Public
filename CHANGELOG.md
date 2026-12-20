@@ -1,8 +1,15 @@
 # Changelog
 
-What's new on [illegal.photos](https://illegal.photos), newest first.
+What's new on [grope.dev](https://grope.dev), newest first.
 
 Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Illegal-Photos-Public/issues/new/choose).
+
+## 2026-12-20
+
+### Changed
+
+- **illegal.photos is now grope.dev:** new name, new address, same site. Your page, username, badges and settings stay exactly as they are, and your page lives at grope.dev/yourname.
+- **Discord messages in red:** messages from our Discord bot now use the site's red and a new red banner.
 
 ## 2026-12-19
 
