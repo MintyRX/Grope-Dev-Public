@@ -8,6 +8,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Improved
 
+- **Steadier release checks:** the editor save check no longer trips on the templates panel's button on phones.
 - **Updates go live more reliably:** work-in-progress branches no longer use up the site's daily build allowance.
 - **Faster storage and domain numbers:** the Overview's storage total and the user counts on domain lists are now worked out by the database, so they stay quick and correct with any number of files or people.
 - **Checked before every release:** the browser checks for sign-up, the editor, uploads and settings now run on every proposed change, so broken flows get caught before they go live.
