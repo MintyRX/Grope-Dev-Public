@@ -9,6 +9,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 ### New
 
 - **Custom domains:** show your page on a domain you own, like yourname.com. Add it in Premium → Custom domain, add the one DNS record we show you, and it goes live with a secure padlock. Your grope.dev link keeps working.
+- **Terms and privacy:** grope.dev now has a [Terms of Service](https://grope.dev/terms) and a [Privacy Policy](https://grope.dev/privacy), linked from the home page, sign-up and the help center. They spell out what we collect, why, and how to get it removed.
 
 ### Changed
 
