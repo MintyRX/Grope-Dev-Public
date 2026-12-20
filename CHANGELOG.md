@@ -8,6 +8,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### New
 
+- **Desktop app for Windows:** capture a region, your whole screen or a screen recording with one hotkey, and it uploads to your Image host with the link already copied. Get your upload key from Dashboard → Image host → Desktop app.
 - **Preview templates with your own content:** the full template preview has a new switch, With my content, that shows the look with your avatar, name, bio and links, exactly as it would look after you use it.
 - **Template previews:** template cards now show the real saved page, live, instead of a colour sketch. Click one to open a full preview with its intro, music and effects, switch between desktop and phone, and use it right from there.
 - **Image host:** upload screenshots and clips from the new Image host page, sort them into folders, and share each one with a short grope.dev/i link that shows the picture or clip right in Discord. Set up ShareX in two clicks to upload every screenshot automatically, and share text with pastes at grope.dev/p.
