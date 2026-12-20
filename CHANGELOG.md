@@ -24,6 +24,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 - **Custom domains work like a community list:** add your own domain as public (anyone can use it) or private (just you), and apply any public domain from the searchable list. Your page and your image host links and pastes all use the domain you apply.
 - **New Discord invite:** join our Discord at discord.gg/gropes.
+- **No dead links from the desktop app:** a screenshot or recording only gets a working link once the site has checked it really uploaded. Uploads that never finished are cleared on their own and give your storage back. Update the app to 0.3.0 to have links checked right away.
 
 - **illegal.photos is now grope.dev:** new name, new address, same site. Your page, username, badges and settings stay exactly as they are, and your page lives at grope.dev/yourname.
 - **Discord messages in red:** messages from our Discord bot now use the site's red and a new red banner.
