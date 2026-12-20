@@ -8,6 +8,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Improved
 
+- **Fewer broken releases:** a new set of browser checks signs up a fresh account and walks it through the editor, links, templates, uploads and admin on desktop and phone.
 - **Steadier connections:** GitHub, YouTube, Twitch, Steam and Roblox cards on pages are better protected from one visitor overloading them, so they keep loading for everyone.
 - **Idea form stays open:** the feature idea form on the home page can no longer be filled up by one person sending many ideas.
 - **Emoji in names and descriptions:** a display name or template description that ends in an emoji at the length limit now saves instead of failing.
