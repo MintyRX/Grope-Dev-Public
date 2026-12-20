@@ -21,22 +21,64 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 ### New
 
 - **Paste tools:** pastes now have a Copy button and a Wrap lines switch, so long lines are easy to read on a phone.
+- **Search modules in Advanced:** type to find a module in the editor's list, then press Enter to open it.
+- **Drag to reorder links:** grab a link by its handle and drop it where you want it.
+- **Tidier module settings:** cursor trail options only show when a trail or click burst is on, volume and cursor size are sliders, and Discord status tells you to link Discord first.
+- **Paste a link:** paste a web address into your Links and it's added with the right icon.
+- **Reset look:** put a module's colours, sizes and choices back to how they started, without losing your text, links or images.
+- **Save with Ctrl+S:** press Ctrl+S (Cmd+S on a Mac) in the editor to save your page.
+- **Unsaved changes:** the editor asks before you leave with changes you haven't saved, and can save them on the way out.
+- **Show on:** pick whether a module shows everywhere, only on phones and tablets, or only on computers.
+- **Keyboard shortcuts sheet:** press ? in the editor to see every shortcut, with the right keys for Mac or Windows.
+- **Redo in the editor:** step forward again after an Undo, with the Redo button or Ctrl+Shift+Z.
+- **Find modules faster:** the Add module menu has a search box and groups, so "email" finds Contact and "tip" finds Support me.
+- **Now:** a new module for what you're reading, playing, building or learning, with links and when you last updated it.
+- **Support me:** a new module for your Ko-fi, Patreon, PayPal and other tip links, with an optional goal and progress bar.
+- **Hours:** a new module for your opening or available hours, with Open now or when you open next, worked out in your time zone, and a switch that shows them in the visitor's own time.
+- **Commissions:** a new module for your price list, with Open, Waitlist or Closed at the top and a button to request one.
+- **Your email stays hidden on your page:** the Contact module now sends your address scrambled, so it isn't anywhere in your page until a visitor taps Show email.
+- **Contact:** a new module with your email (hidden from bots until a visitor taps Show email, then one tap to copy), your phone number and a booking link.
+- **Video:** a new module for a YouTube, Vimeo or video file on your card. It plays when a visitor taps it, so your page loads as fast as before.
+- **Put your modules in your own order:** move any module on your card up or down in the editor, or reset to the built-in order.
+- **Show a module only for a while:** any module on your card can now appear and disappear on its own. Set From and Until times in its settings, for example for an event.
+- **Gallery alt text and captions:** describe each picture for people using screen readers, and add a caption that shows under it in the full-size view.
+- **Local time:** a new module that shows what time it is for you, as a slim pill or a big clock under a day arc with a dot in your accent color where your day is. Search for your time zone or press Use mine; 12-hour clock and seconds are optional.
+- **Countdown:** a new module that counts down to a date you pick, like a release, a birthday or a stream, as large numbers or a single line. When it hits zero it shows your own line and link, or hides itself.
+- **Gallery:** a new module that shows up to 12 of your pictures in a square grid, 2 to 4 across. Click one to see it full size with its caption, and go through them with the arrows.
+- **Status line:** a new module for a short line like "currently: building my page" that types out, fades or flips through up to 8 lines.
+- **Quote:** a new module for a favorite quote and who said it, or up to 8 that take turns, as a pull quote, a quiet card or a slim ticker.
+- **Tags:** a new module for up to 16 interest or skill tags with optional emoji, as hashtags, chips or a slowly scrolling marquee with a pause button.
+- **Copy chips:** a new module for up to 6 things visitors copy with one tap, like your email, a wallet address or a gamer tag. Long values are shortened in the middle so both ends stay readable, and a Compact style fits them in one row of chips.
+- **Timeline:** a new module for up to 8 milestones down a line in your accent color, as plain lines or small cards, each with when it happened, a title and an optional short note.
+- **Q&A:** a new module for up to 10 questions visitors open to read your answers, as lines, cards or chat bubbles.
+- **Four new card materials and three presets:** Obsidian (polished dark stone), Neon (a glowing line in your accent color), Mesh (soft pools of light) and Outline (only a line, so your background shows through). Use them for the whole card or any box, or start from the new Obsidian, Neon and Dusk presets in Page look.
+- **Starter kits:** eleven one-click looks above the presets in Customize → Theme (Afterhours, Signal, Whiteout, Broadsheet, Arcade, Nightbloom, Gallery, Ledger, Late shift, Concrete and Broadcast). Each sets the colors, font, card, profile effect, entrance, name effect and cursor together. Hover one to try it on the preview, and Undo puts your old look back.
+- **Page entrances:** your modules can now come in one after another when your page opens, with a fade, rise, scale or blur. Pick one under Page look → Entrance; hover a tile to see it. Visitors who turn off motion see your page at once.
+- **Profile effects:** pick an effect that plays across your whole card, like embers, snowfall, rain on glass, petals, a starfield, a CRT sweep, an aurora or lightning. Find them under Page look in the editor: hover one to try it on your page, click to use it. They sit under your text so it stays easy to read.
+- **Share your page, better:** the QR code now points to your custom domain when you use one, scans better as dark on white with a proper border, and downloads as a sharp PNG as well as an SVG.
 - **Premade cursors:** the Cursor effect now has 30 ready-made cursors to pick from: arrows like Chrome, Gold, Ember, Neon and Pixel, and shapes like a crosshair, flame, ghost, skull, sword and cherry. Hover one to try it, click to use it. No upload needed.
 - **Your new page isn't empty:** a page you just claimed starts with your name showing and your picture switched on, ready for you to add one, so your first preview has something to build on.
 - **Separate domain for image links:** Image host now has its own Link domain list, so your screenshot and paste links can use a different domain from your page. Anyone already on a custom domain keeps it for both.
+- **Link button styles:** Social links can now show as tiles, pills with each name, or full-width buttons, with soft, round or square corners and a hover effect: grow, lift, glow, fill or shine, and an optional ripple or sparkle burst on click. On phones, every icon is a full-size tap target.
 - **See your upload key any time:** Dashboard → Image host → Desktop app now has Reveal and Copy for your key whenever you need it, not just when you make it. Keys made before today need one new key first.
 - **Safer sign-in messages:** the login, sign-up and password pages now only show our own messages, so a link can't put made-up text on them.
+- **Animated backgrounds:** the Background module has six new moving backgrounds in your accent color: gradient drift, contour lines, grain and light, dot ripple, starfield and liquid chrome.
 - **Bigger uploads from the desktop app:** screenshots and screen recordings from the app can now be up to your normal file limit instead of 4 MB, so longer recordings upload too.
 - **Big galleries load in full:** accounts with more than 1000 uploads now see every file in Image host and the page editor, the storage bar counts all of them, deleting an account removes all of its files, and the sitemap lists more than 1000 pages.
+- **Music visualizer:** the Music player can show moving bars or a wave behind its seek bar, in your accent color. Turn it on with Visualizer in the player's settings. On phones, the seek and volume sliders are easier to grab.
 - **Desktop app for Windows:** capture a region, your whole screen or a screen recording with one hotkey, and it uploads to your Image host with the link already copied. Get your upload key from Dashboard → Image host → Desktop app.
 - **Easier with a keyboard and screen reader:** the home page and help center now name their menus and sidebars, so screen reader users can tell them apart and jump straight to the one they want.
+- **More name effects and avatar decorations:** five new display name effects (champagne, frost, scanlines, focus pull and split color) and five new avatar decorations (eclipse, vinyl, comet, radar and crystals).
 - **Preview templates with your own content:** the full template preview has a new switch, With my content, that shows the look with your avatar, name, bio and links, exactly as it would look after you use it.
 - **More automatic checks:** uploads, pastes, custom domains, templates and view counts now have more automatic checks on the database rules behind them, so a change that breaks one is caught before it ships.
+- **Click to enter styles:** the enter screen has five new looks: Terminal boot, Ticket stub, Iris, VHS and Press Enter. Pick one under Style in Click to enter.
 - **Template previews:** template cards now show the real saved page, live, instead of a colour sketch. Click one to open a full preview with its intro, music and effects, switch between desktop and phone, and use it right from there.
 - **Easier with a keyboard and screen reader:** after "click to enter" on a page, the next Tab goes straight to the page's first link, and pages without a name module and shared images now announce a title to screen readers.
 - **Image host:** upload screenshots and clips from the new Image host page, sort them into folders, and share each one with a short grope.dev/i link that shows the picture or clip right in Discord. Set up ShareX in two clicks to upload every screenshot automatically, and share text with pastes at grope.dev/p.
 - **More help articles:** the help center now has step-by-step guides for the desktop app and upload keys, ShareX, pastes, custom domains, custom cursors, display name effects, avatar decorations and template previews.
+- **Divider:** a new module for a section break below the module you pick: a fading hairline, a row of spaced dots, a thin wave or a short label between two lines.
 - **Custom domains:** pick a domain for your page and image host links in Premium → Domains, or add one you own. Your grope.dev links keep working.
+- **Bio looks:** static bios can be a quieter note, hide ||redacted|| words under bars that lift on hover or tap, or sweep a marker behind ==highlighted== words.
 - **Terms and privacy:** grope.dev now has a [Terms of Service](https://grope.dev/terms) and a [Privacy Policy](https://grope.dev/privacy), linked from the home page, sign-up and the help center. They spell out what we collect, why, and how to get it removed.
 - **Safer admin tools:** staff can no longer ban or delete another admin without removing their admin role first, a file limit can't be set above the storage limit, and the admin panel now says so when a ban, invite or idea change didn't go through instead of reporting success.
 - **Admin history:** the admin panel now keeps a list of what staff changed, who changed it and when, and shows the latest 50 actions.
@@ -51,6 +93,9 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Changed
 
+- **Honest save status:** the editor stops saying "Saved. Your page is live." as soon as you change something again.
+- **See a module before you add it:** in the Add module menu, the new modules show a short description and a small preview with sample content when you point at or tab to them. On a phone, the first tap shows the preview and the second adds the module.
+- **Badge names stay on screen:** on small phones, the name that pops up over your first or last badge no longer runs off the edge of the screen.
 - **Custom domains work like a community list:** add your own domain as public (anyone can use it) or private (just you), and apply any public domain from the searchable list. Your page and your image host links and pastes all use the domain you apply.
 - **Your domain everywhere in the dashboard:** once you pick a custom domain for your page, the sidebar, Overview, Share your page (link and QR code), the editor, Aliases and Metadata all show and copy your page on that domain.
 - **Still cursors with reduced motion:** if your device asks for less motion, a custom cursor picture now still shows. Animated cursors show their first frame instead of moving.
@@ -61,6 +106,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 - **Animated cursor files:** a broken or oversized .ani cursor no longer freezes the page or the upload. Very long cursors keep their first 300 frames.
 - **Particle parallax off:** switching Mouse parallax off now settles the particles back to the centre instead of leaving them shifted.
+- **Dashboard fits small phones:** Overview, Image host and Badges no longer run off the side of a narrow phone, and buttons, tabs, switches and the menu are easier to tap.
 
 - **illegal.photos is now grope.dev:** new name, new address, same site. Your page, username, badges and settings stay exactly as they are, and your page lives at grope.dev/yourname.
 - **Discord messages in red:** messages from our Discord bot now use the site's red and a new red banner.
@@ -70,6 +116,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **New Discord banner:** a new 3D grope.dev banner on our Discord bot's messages, old ones included: the chrome G swinging on a chrome chain.
 - **Freed domains come off our host too:** when a domain someone started setting up but never finished is freed for someone else, it's now removed from our hosting as well, so the new owner starts clean.
 - **New Discord invite:** every Discord link on grope.dev now uses our new address, discord.gg/gropes.
+- **Tidier color pickers:** color settings in the editor are now one short row each, a rounded swatch with its hex code, every Connections module shows its icon so the names line up, and picture-only modules (Avatar, Banner, Card) no longer show a Text Color setting they don't use.
 
 ### Fixed
 
@@ -91,6 +138,8 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 - **More accurate analytics:** scripts and empty browsers are treated as bots, and visits from grope.dev or your own custom domain no longer show up as referrers. The Analytics page now says days run on UTC time.
 
 - **Connection cards stay calm when a service has trouble:** if GitHub, Steam, YouTube, Twitch, Roblox or a Discord server is slow, down or answers nonsense, its card now stays hidden instead of waiting or breaking, and we ask that service less often while it recovers.
+- **Bios load cleanly with reduced motion:** for visitors who turn animations off, a typed bio now shows straight away without a page error.
+
 ## 2026-12-19
 
 ### New
