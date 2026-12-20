@@ -8,6 +8,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/MintyRX/Ille
 
 ### Improved
 
+- **Updates go live more reliably:** work-in-progress branches no longer use up the site's daily build allowance.
 - **Faster storage and domain numbers:** the Overview's storage total and the user counts on domain lists are now worked out by the database, so they stay quick and correct with any number of files or people.
 - **Checked before every release:** the browser checks for sign-up, the editor, uploads and settings now run on every proposed change, so broken flows get caught before they go live.
 - **Fewer broken releases:** a new set of browser checks signs up a fresh account and walks it through the editor, links, templates, uploads and admin on desktop and phone.
