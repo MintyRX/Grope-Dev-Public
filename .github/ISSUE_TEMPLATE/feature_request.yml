@@ -4,7 +4,7 @@ labels: [feature]
 body:
   - type: markdown
     attributes:
-      value: "**Issues are public.** You can also use the [form on the site](https://grope.dev/#suggest) instead."
+      value: "**Issues are public.** You can use the [form on the site](https://grope.dev/#suggest) instead."
   - type: textarea
     id: idea
     attributes:
